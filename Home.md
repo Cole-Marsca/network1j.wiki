@@ -1,0 +1,6 @@
+The networking lab's primary objective is to familiarize students with fundamental network tools and commands within a Windows environment. These commands serve as essential tools for network troubleshooting and analysis. The lab begins by demonstrating the ping command's usage, allowing students to test network connectivity by pinging both a website (champlain.edu) and a well-known DNS server (8.8.8.8). Next, the nslookup command is introduced, helping students identify domain names from IP addresses and vice versa. Tracing the route of network traffic using the tracert command is also covered, with students comparing the routes to the University of Vermont (UVM) and the University of Kyiv. Additionally, the lab explores getmac for retrieving MAC addresses, hostname to display the computer's name or Fully Qualified Domain Name (FQDN), and netstat for detailed network statistics. The lab concludes by instructing students to access an Apache2 web page hosted on an Ubuntu VM from their Windows VM, followed by a netstat analysis to identify the connection, the responsible application, and its state. These hands-on exercises equip students with valuable skills for working with networks in a Windows environment.
+
+
+
+
+
